@@ -1,0 +1,65 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { person, business, website } from '../schema';
+const schema = { '@context': 'https://schema.org', '@graph': [website, business, person, { '@type': 'ProfilePage', '@id': 'https://anentspannt.de/wer-mit-dir-geht/#profil', url: 'https://anentspannt.de/wer-mit-dir-geht/', name: 'Wer mit dir geht – Antje Häntzschel', mainEntity: { '@id': 'https://anentspannt.de/#antje' }, isPartOf: { '@id': 'https://anentspannt.de/#website' } }] };
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/unterseite.css';
+---
+<Layout
+  title="Antje Häntzschel – Wer mit dir geht | AnEntspannt"
+  description="Wer mit dir geht: Antje, AnEntspannt. Über drei Jahrzehnte im Konzern, Personal- und Business-Coach, zuhause in der Natur rund um Ebersbach an der Fils."
+  schema={schema}
+>
+<Header current="weg" />
+<main class="weg-seite">
+    <section class="brief-kopf">
+      <div class="brief-kopf-text">
+        <h1>Wer mit dir geht</h1>
+        <p class="kopf-lead">Ich kenne den vollen Kalender<br> und den stillen Waldweg. Beides darf sein.</p>
+        <p class="zeilen"><span class="zeile">Ich bin neugierig auf Menschen und auf das, was sie bewegt.</span><span class="zeile">Draußen fällt mir vieles leichter, auch das Zuhören.</span></p>
+        <p class="zeilen"><span class="zeile">Der Alltag darf ruhig leicht sein,</span><span class="zeile">und das Leben kann neue Richtungen nehmen.</span><span class="zeile">Deinen Kompass trägst du in dir.</span><span class="zeile">Ich gehe gern ein Stück mit.</span></p>
+      </div>
+      <div class="rubrik-bild hoch">
+        <img src="/fotos/antje-portrait-wald-mitte.jpg" alt="Antje lacht offen in die Kamera, im Wald">
+      </div>
+    </section>
+
+    <section class="geschichte">
+      <svg class="saeule-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="12" cy="24" r="4" fill="#CFA83A"/><circle cx="24" cy="24" r="4" fill="#CFA83A"/><circle cx="36" cy="24" r="4" fill="#CFA83A"/></svg>
+      <h2>Wie es dazu kam</h2>
+      <p class="zeilen"><span class="zeile">Angefangen habe ich mit einer Ausbildung im Konzern,</span><span class="zeile">ohne genau zu wissen, wohin es geht.</span><span class="zeile">Nebenher habe ich BWL studiert,</span><span class="zeile">und immer wieder haben sich neue Türen geöffnet.</span></p>
+      <p class="zeilen"><span class="zeile">Mein Weg führte mich über viele Stationen:</span><span class="zeile">Qualitätsmanagement, Prozessoptimierung, Ausbildungsleitung,</span><span class="zeile">IHK-Prüferin, Teamleiterin, Assistenz</span><span class="zeile">und heute HR Controlling und Moderation.</span><span class="zeile">Über drei Jahrzehnte, in denen ich viel über Menschen gelernt habe.</span><span class="zeile">Dafür bin ich dankbar.</span></p>
+      <p class="zeilen"><span class="zeile">Irgendwann wurde eine Frage lauter: Was ist da noch?</span><span class="zeile">Lange habe ich die Antwort im Außen gesucht.</span><span class="zeile">Bis ich gemerkt habe: Sie ist längst in mir.</span><span class="zeile">Daraus ist der Wunsch gewachsen, andere auf ihrem Weg zu begleiten.</span><span class="zeile">Den Grundstein dafür habe ich mit meiner Ausbildung zum Personal- und Business-Coach gelegt.</span><span class="zeile">So ist AnEntspannt gereift, neben meiner Arbeit im Konzern.</span></p>
+      <figure class="geschichte-bild"><img src="/fotos/antje-sprung.jpg" alt="Antje springt mit ausgebreiteten Armen auf einem herbstlichen Waldweg" loading="lazy" decoding="async"></figure>
+    </section>
+
+    <section class="geschichte">
+      <svg class="saeule-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" stroke="#C9A09A" stroke-width="1" fill="none" opacity="0.35"/><circle cx="24" cy="24" r="15" stroke="#C9A09A" stroke-width="1.3" fill="none" opacity="0.6"/><circle cx="24" cy="24" r="7" fill="#C9A09A"/></svg>
+      <h2>Was mich trägt</h2>
+      <p class="zeilen"><span class="zeile">In der Natur komme ich zur Ruhe und finde neue Kraft.</span><span class="zeile">Jede Bewegung darin hat mich etwas gelehrt.</span></p>
+      <p class="zeilen"><span class="zeile">Auf dem SUP schenkt mir das ruhige Wasser Ausgeglichenheit.</span><span class="zeile">Und wenn es wellig wird, lasse ich den Widerstand los und gleite mit der Welle.</span><span class="zeile">Auf dem Gravelbike habe ich erfahren,</span><span class="zeile">dass auch holprige Wege mich tragen.</span><span class="zeile">Und beim <span style="white-space:nowrap">Zermatt-Marathon</span> habe ich erlebt:</span><span class="zeile">Auch wenn der Weg steil ist und die Knie zittern,</span><span class="zeile">finde ich in mir die Kraft für den nächsten Schritt.</span></p>
+      <p class="zeilen"><span class="zeile">In der Meditation finde ich Zeit mit mir, um einfach zu sein.</span></p>
+      <figure class="geschichte-bild"><img src="/fotos/antje-stein.jpg" alt="Antje liegt entspannt und lachend auf einem großen, moosbewachsenen Stein im Wald" loading="lazy" decoding="async"></figure>
+    </section>
+
+    <section class="geschichte">
+      <svg class="saeule-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M 4 28 Q 12 18, 20 28 T 36 28 T 44 24" stroke="#5A8A82" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+      <h2>Wie ich begleite</h2>
+      <p class="zeilen"><span class="zeile">Zu Beginn gebe ich dir eine Karte.</span><span class="zeile">Darauf darfst du notieren, was dich heute auf den Weg bringt, oder auch nichts.</span><span class="zeile">Ganz wie du magst.</span></p>
+      <figure class="geschichte-bild" style="margin-bottom: 36px"><img src="/fotos/karte-vorder-rueckseite-laub.jpg" alt="Vorder- und Rückseite der Walk-&amp;-Listen-Karte auf einem herbstlichen Laubweg" loading="lazy" decoding="async"></figure>
+      <p class="zeilen"><span class="zeile">Wir gehen los, und nach den ersten Schritten bleiben wir kurz stehen.</span><span class="zeile">Vielleicht möchte noch etwas notiert werden.</span><span class="zeile">Was ist gerade da?</span></p>
+      <p class="zeilen"><span class="zeile">Es ist deine Zeit. Du darfst sprechen oder auch schweigen.</span><span class="zeile">Ich gehe neben dir und spiegle dir, was ich wahrnehme.</span><span class="zeile">Es entwickelt sich gemeinsam, ohne Plan.</span></p>
+      <p class="zeilen schluss"><span class="zeile">Die Antwort war längst in dir.</span><span class="zeile">Manchmal braucht es nur jemanden, der mitgeht.</span></p>
+    </section>
+
+
+
+    <div class="weg-cta">
+      <p>Magst du ein Stück mitgehen?</p>
+      <a href="/#kontakt" class="hero-cta">→ Lass uns losgehen</a>
+    </div>
+</main>
+
+<Footer />
+</Layout>

@@ -1,0 +1,19 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/unterseite.css';
+---
+<Layout title="Danke — AnEntspannt" description="Deine Nachricht ist angekommen." noindex>
+<Header />
+<main class="weg-seite">
+    <section class="geschichte">
+      <h1>Danke, deine Nachricht ist angekommen.</h1>
+      <p class="zeilen"><span class="zeile">Ich melde mich in der Regel innerhalb weniger Tage.</span><span class="zeile">Wir telefonieren kurz und finden dann gemeinsam einen Termin.</span></p>
+    </section>
+    <div class="weg-cta">
+      <a href="/" class="hero-cta">→ Zurück zur Startseite</a>
+    </div>
+</main>
+<Footer />
+</Layout>

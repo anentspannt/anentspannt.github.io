@@ -1,0 +1,170 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ContactForm from '../components/ContactForm.astro';
+import '../styles/startseite.css';
+import { person, business, website, faqPage } from '../schema';
+
+const faq = [
+  { frage: 'Was ist Walk & Listen?', antwort: 'Wir gehen gemeinsam durch Wald und Feld, 90 Minuten vor Ort oder 60 Minuten am Telefon, und du erzählst, was dich gerade bewegt. Ich höre zu, sage, was ich wahrnehme, und frage nach. Die Antworten findest du selbst.' },
+  { frage: 'Für wen ist Walk & Listen?', antwort: 'Für dich, wenn du spürst, dass es noch mehr gibt, wenn du vor einer Veränderung stehst oder einfach deine Gedanken sortieren möchtest.' },
+  { frage: 'Was bringe ich mit?', antwort: 'Bequeme Schuhe und das, was dich gerade beschäftigt. Es darf auch noch ungeordnet sein. Unterwegs kann sich zeigen, was sich zeigen möchte.' },
+  { frage: 'Wie fangen wir an?', antwort: 'Zuerst telefonieren wir kurz, etwa 15 Minuten und kostenfrei. So merken wir beide, ob es passt.' },
+  { frage: 'Wo treffen wir uns?', antwort: 'Meist in 73061 Ebersbach an der Fils. Wohnst du im Umkreis von etwa 20 km, finden wir einen Treffpunkt.' },
+  { frage: 'Wann und bei welchem Wetter?', antwort: 'Im Herbst und Winter am Wochenende, solange es hell ist. Regen ist kein Grund abzusagen, Sturm und Gewitter schon.' },
+  { frage: 'Was, wenn Gehen einmal nicht möglich ist?', antwort: 'Dann sprechen wir per Video miteinander, ganz in Ruhe von zu Hause aus.' },
+  { frage: 'Ist das eine Therapie?', antwort: 'Nein. Walk & Listen ist ein Gespräch beim Gehen. Es ersetzt keine Psychotherapie oder ärztliche Behandlung.' },
+];
+const schema = { '@context': 'https://schema.org', '@graph': [website, business, person, faqPage(faq)] };
+---
+<Layout
+  title="Walk & Listen in Ebersbach/Fils – Gespräche beim Gehen | AnEntspannt"
+  description="Walk & Listen mit Antje: 90 Minuten Gespräch beim Gehen, in Wald und Feld rund um Ebersbach an der Fils. Ich höre zu, spiegle und frage nach. Auch am Telefon möglich."
+  schema={schema}
+>
+<Header home />
+<main>
+
+  <section class="hero">
+    <div class="hero-zentriert">
+
+      <div class="welcome-text">
+        <h1 class="hero-titel">AnEntspannt – Gespräche beim Gehen<span> in Ebersbach an der Fils</span></h1>
+        <p class="hero-frage">Du spürst,<br>dass es noch mehr gibt<br>als nur zu funktionieren?</p>
+        <p>So schön, dass du dir Zeit für dich nimmst.<br> Ich heiße Antje und freue mich, dich kennenzulernen.</p>
+        <p>Bei mir darfst du ehrlich sagen, was dich bewegt.<br> Draußen, in deinem Tempo.</p>
+        <p class="hero-wie">Ich fasse in Worte, was ich höre und wahrnehme, und frage nach.<br> Vielleicht hörst du dich dabei selbst ein Stück klarer.<br> Und manchmal finden sich die Antworten unterwegs.</p>
+        <p class="hero-konkret">Walk &amp; Listen: 90 Minuten Gespräch beim Gehen.<br> Treffpunkt in 73061 Ebersbach an der Fils.</p>
+        <a href="#walk-listen" class="hero-cta">→ Lass uns losgehen</a>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <div class="container">
+      <h2>Meine Haltung</h2>
+      <p class="haltung">Zuhören statt Lösungen liefern.<br>Wahrnehmen statt interpretieren.<br>Mitgehen statt vorausgehen.</p>
+
+      <div class="saeulen">
+
+        <div class="saeule sprechen">
+          <svg class="icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="24" r="4" fill="#CFA83A"/>
+            <circle cx="24" cy="24" r="4" fill="#CFA83A"/>
+            <circle cx="36" cy="24" r="4" fill="#CFA83A"/>
+          </svg>
+          <h3>Sprechen</h3>
+          <p><span class="kern">Aussprechen, was dich beschäftigt.</span><br>Auch das, was du noch nicht greifen kannst.</p>
+        </div>
+
+        <div class="saeule fuehlen">
+          <svg class="icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="22" stroke="#C9A09A" stroke-width="1" opacity="0.35"/>
+            <circle cx="24" cy="24" r="15" stroke="#C9A09A" stroke-width="1.3" opacity="0.6"/>
+            <circle cx="24" cy="24" r="7" fill="#C9A09A"/>
+          </svg>
+          <h3>Fühlen</h3>
+          <p><span class="kern">Raus aus dem Kopf.</span><br>Wieder spüren, was in dir los ist.</p>
+        </div>
+
+        <div class="saeule bewegen">
+          <svg class="icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 4 28 Q 12 18, 20 28 T 36 28 T 44 24" stroke="#5A8A82" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          </svg>
+          <h3>Bewegen</h3>
+          <p><span class="kern">Gehen löst, was im Sitzen festhängt.</span><br>Schritt für Schritt kommt etwas in Fluss.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="walk-listen">
+    <h2>Deine Zeit mit mir</h2>
+
+    <div class="walk-block">
+      <div class="walk-bild">
+        <img src="/fotos/waldweg-herbst-ebersbach-hell.jpg" alt="Ein Waldweg im Herbst, über dem sich die Bäume wie ein Dach schließen" loading="lazy" decoding="async">
+      </div>
+      <div class="walk-text">
+        <h3>Walk &amp; Listen</h3>
+        <p class="walk-saetze">Wir gehen los, durch Wald und Feld.<br> Du erzählst. Ich höre zu.<br> Gemeinsam und doch für dich. Es ist deine Zeit.</p>
+        <p class="walk-info">90 Minuten <span class="dot-warm">·</span> Preis auf Anfrage<br> Treffpunkt in 73061 Ebersbach an der Fils</p>
+        <p class="walk-saison">Im Herbst und Winter am Wochenende.</p>
+        <p class="preis-cta">Wenn du mitgehen möchtest, <a href="#kontakt">schreib mir gern</a>.</p>
+      </div>
+    </div>
+
+    <div class="nachgeordnet telefon-block">
+      <svg class="icon-klein" viewBox="0 0 56 24" aria-hidden="true"><circle cx="6" cy="12" r="4" fill="#5A8A82"/><circle cx="50" cy="12" r="4" fill="#CFA83A"/><path d="M 13 12 Q 19.5 4, 26 12 T 39 12 T 44 12" stroke="#5A8A82" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+      <p class="ww-label">Du wohnst weiter weg?</p>
+      <h4>Walk &amp; Listen am Telefon</h4>
+      <p>Du gehst bei dir los, ich bei mir.<br> 60 Minuten, am Wochenende.</p>
+    </div>
+
+    <div class="nachgeordnet gut-zu-wissen">
+      <h4 class="gzw-titel">Gut zu wissen</h4>
+      <details><summary>Was ist Walk &amp; Listen?</summary><p>Wir gehen gemeinsam durch Wald und Feld,<br> 90 Minuten vor Ort oder 60 Minuten am Telefon,<br> und du erzählst, was dich gerade bewegt.<br> Ich höre zu, sage, was ich wahrnehme, und frage nach.<br> Die Antworten findest du selbst.</p></details>
+      <details><summary>Für wen ist Walk &amp; Listen?</summary><p>Für dich, wenn du spürst, dass es noch mehr gibt,<br> wenn du vor einer Veränderung stehst<br> oder einfach deine Gedanken sortieren möchtest.</p></details>
+      <details><summary>Was bringe ich mit?</summary><p>Bequeme Schuhe und das, was dich gerade beschäftigt.<br> Es darf auch noch ungeordnet sein.<br> Unterwegs kann sich zeigen, was sich zeigen möchte.</p></details>
+      <details><summary>Wie fangen wir an?</summary><p>Zuerst telefonieren wir kurz, etwa 15 Minuten und kostenfrei.<br> So merken wir beide, ob es passt.</p></details>
+      <details><summary>Wo treffen wir uns?</summary><p>Meist in 73061 Ebersbach an der Fils.<br> Wohnst du im Umkreis von etwa 20 km, finden wir einen Treffpunkt.</p></details>
+      <details><summary>Wann und bei welchem Wetter?</summary><p>Im Herbst und Winter am Wochenende, solange es hell ist.<br> Regen ist kein Grund abzusagen, Sturm und Gewitter schon.</p></details>
+      <details><summary>Was, wenn Gehen einmal nicht möglich ist?</summary><p>Dann sprechen wir per Video miteinander,<br> ganz in Ruhe von zu Hause aus.</p></details>
+      <details><summary>Ist das eine Therapie?</summary><p>Nein. Walk &amp; Listen ist ein Gespräch beim Gehen.<br> Es ersetzt keine Psychotherapie oder ärztliche Behandlung.</p></details>
+    </div>
+
+    <div class="austausch">
+      <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="9" r="4.5" fill="#CFA83A"/><circle cx="39" cy="24" r="4.5" fill="#5A8A82"/><circle cx="24" cy="39" r="4.5" fill="#CFA83A"/><circle cx="9" cy="24" r="4.5" fill="#5A8A82"/><circle cx="24" cy="24" r="15" stroke="#5A8A82" stroke-width="1" fill="none" opacity="0.35"/></svg>
+      <p class="ww-label">Sobald sich vier finden</p>
+      <h3>Austausch zu viert</h3>
+      <p>Vier Menschen, einmal im Monat, per Video oder vor Ort.</p>
+      <a href="#kontakt" class="hero-cta">→ Schreib mir, wenn du dabei sein möchtest</a>
+    </div>
+
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="weg-block">
+    <h2>Wer mit dir geht</h2>
+    <div class="magazin magazin-image-right">
+
+      <div class="magazin-text mein-weg-text">
+        <p>Ich bin auf dem Weg.</p>
+        <p>Das Gefühl, dass es noch mehr gibt, kenne ich nur zu gut.<br> <span style="white-space:nowrap">Genau deshalb möchte ich Menschen auf ihrem Weg begleiten.</span></p>
+        <a href="/wer-mit-dir-geht/" class="mehr-link">→ Mehr über mich und wie es dazu kam</a>
+      </div>
+
+      <div class="magazin-image">
+        <img class="foto quer" src="/fotos/antje-weg-erzaehlen.jpg" alt="Antje erzählt im Gehen auf einem langen Waldweg" style="object-position: 50% 45%" loading="lazy" decoding="async">
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="kontakt">
+    <h2>Schreib mir</h2>
+    <div class="kontakt-text">
+      <p>Wenn du das liest und etwas in dir mitgeht,<br>dann freue ich mich über eine Nachricht.</p>
+      <p class="naechster-schritt">Ich melde mich in der Regel innerhalb weniger Tage.<br>Wir telefonieren kurz und finden dann gemeinsam einen Termin.</p>
+      <p>
+        <a href="mailto:antje@anentspannt.de" class="mail-link"><svg class="mail-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>antje@anentspannt.de</a>
+      </p>
+    </div>
+
+    <ContactForm />
+  </section>
+
+</main>
+
+<Footer home />
+</Layout>

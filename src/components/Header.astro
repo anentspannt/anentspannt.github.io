@@ -1,0 +1,23 @@
+---
+interface Props { home?: boolean; current?: 'weg' }
+const { home = false, current } = Astro.props;
+const pre = home ? '' : '/';
+---
+<nav class="scroll-leiste kopfleiste" aria-label="Hauptmenü">
+  <a href={home ? '#' : '/'} class="leiste-marke" aria-label={home ? 'Nach oben' : 'Zur Startseite'}>
+    <svg class="leiste-zeichen" viewBox="78 108 244 122" aria-hidden="true">
+      <circle cx="200" cy="174" r="36" fill="#CFA83A"/>
+      <path d="M 174.6 210.2 A 52 52 0 0 0 238.0 219.1" fill="none" stroke="#C9A09A" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 250.6 208.9 A 52 52 0 1 0 174.6 210.2" fill="none" stroke="#C9A09A" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 85 210 Q 125 224 158 214 Q 200 202 242 214 Q 282 224 315 210" stroke="#5A8A82" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+    <span class="leiste-name">AnEntspannt<small><i class="t-s">sprechen</i> <b>·</b> <i class="t-f">fühlen</i> <b>·</b> <i class="t-b">bewegen</i></small></span>
+  </a>
+  <div class="leiste-links">
+    <a href={`${pre}#walk-listen`}>Deine Zeit mit mir</a>
+    {current === 'weg'
+      ? <a href="/wer-mit-dir-geht/" aria-current="page" class="aktiv">Wer mit dir geht</a>
+      : <a href="/wer-mit-dir-geht/">Wer mit dir geht</a>}
+    <a href={`${pre}#kontakt`}>Schreib mir</a>
+  </div>
+</nav>

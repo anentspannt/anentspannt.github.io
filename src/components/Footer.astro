@@ -1,0 +1,35 @@
+---
+interface Props { home?: boolean }
+const { home = false } = Astro.props;
+---
+{home ? (
+<footer>
+  <div class="container">
+    Du darfst losgehen, ohne zu wissen, wohin.<br>Und ankommen, so wie du bist.
+
+    <div class="footer-legal">
+      <a href="/wer-mit-dir-geht/">Wer mit dir geht</a>
+      <span style="opacity:0.5">·</span>
+      <a href="/impressum/">Impressum</a>
+      <span style="opacity:0.5">·</span>
+      <a href="/datenschutz/">Datenschutz</a>
+      <span style="opacity:0.5">·</span>
+      © AnEntspannt 2026
+    </div>
+  </div>
+</footer>
+) : (
+<footer>
+  Du darfst losgehen, ohne zu wissen, wohin.<br>Und ankommen, so wie du bist.
+
+  <div class="footer-legal">
+    <a href="/">Startseite</a>
+    <span style="opacity:0.5">·</span>
+    <a href="/impressum/">Impressum</a>
+    <span style="opacity:0.5">·</span>
+    <a href="/datenschutz/">Datenschutz</a>
+    <span style="opacity:0.5">·</span>
+    © AnEntspannt 2026
+  </div>
+</footer>
+)}

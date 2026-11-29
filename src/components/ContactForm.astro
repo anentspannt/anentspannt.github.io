@@ -1,0 +1,42 @@
+---
+import { FORM_ENDPOINT, SITE_DOMAIN } from '../config';
+---
+<form class="kontakt-formular" action={FORM_ENDPOINT} method="post">
+  <input type="hidden" name="site" value={SITE_DOMAIN}>
+  <div style="position:absolute;left:-9999px" aria-hidden="true">
+    <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+  </div>
+  <div class="feld">
+    <label for="name">Dein Name</label>
+    <input type="text" id="name" name="name" required>
+  </div>
+  <div class="feld">
+    <label for="email">Deine E-Mail</label>
+    <input type="email" id="email" name="email" required>
+  </div>
+  <div class="feld">
+    <label>Wie möchtest du losgehen?</label>
+    <div class="auswahl">
+      <label><input type="radio" name="anliegen" value="Walk & Listen vor Ort" checked> Walk &amp; Listen vor Ort</label>
+      <label><input type="radio" name="anliegen" value="Walk & Listen am Telefon"> Walk &amp; Listen am Telefon</label>
+      <label><input type="radio" name="anliegen" value="Interesse am Austausch zu viert"> Interesse am Austausch zu viert</label>
+      <label><input type="radio" name="anliegen" value="Erst einmal mit einer Frage"> Erst einmal mit einer Frage</label>
+    </div>
+  </div>
+  <div class="feld">
+    <label for="nachricht">Deine Nachricht <span class="optional">· ein Satz genügt</span></label>
+    <textarea id="nachricht" name="message" required placeholder="Ein Satz genügt."></textarea>
+  </div>
+  <div class="feld zustimmung">
+    <label><input type="checkbox" name="privacy" value="ja" required> <span>Ich bin einverstanden, dass meine Angaben zur Beantwortung meiner Anfrage verwendet werden. Mehr dazu in der <a href="/datenschutz/">Datenschutzerklärung</a>.</span></label>
+  </div>
+  <button type="submit">Nachricht schicken</button>
+
+  <p class="datenschutz-hinweis">Deine Worte bleiben bei mir.</p>
+</form>
+
+<style>
+  .zustimmung label { display: flex; align-items: flex-start; gap: 10px; font-family: inherit; font-size: 0.85rem; line-height: 1.5; color: var(--text-soft); cursor: pointer; }
+  .zustimmung input { width: auto; margin-top: 3px; accent-color: var(--darker); flex: none; }
+  .zustimmung a { color: var(--darker); }
+</style>
